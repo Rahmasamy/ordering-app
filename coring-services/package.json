@@ -1,8 +1,8 @@
 {
   "scripts": {
-    "build": "node init && tsc",
-    "dev": "node init && tsx watch src/server",
-    "start": "node init && node dist/server.js",
+    "build": "tsc",
+    "dev": "tsx watch src/server",
+    "start": "node dist/server.js",
     "migrate:latest": "tsx node_modules/knex/bin/cli.js migrate:latest",
     "migrate:rollback": "tsx node_modules/knex/bin/cli.js migrate:rollback",
     "seed:run": "tsx node_modules/knex/bin/cli.js seed:run"
